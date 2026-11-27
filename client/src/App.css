@@ -1,0 +1,377 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f8fc;
+  color: #20243a;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+}
+
+.navbar h2 {
+  color: #242b50;
+}
+
+.navbar h2 span {
+  color: #6754e8;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+}
+
+.login-btn {
+  padding: 10px 22px;
+  border: none;
+  background: #6754e8;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 10%;
+  gap: 50px;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.tagline {
+  color: #6754e8;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+.hero-content h1 span {
+  color: #6754e8;
+}
+
+.description {
+  color: #777;
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+.create-btn {
+  background: #6754e8;
+  color: white;
+  border: none;
+  padding: 16px 28px;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero-card {
+  background: white;
+  padding: 35px;
+  width: 330px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px #00000012;
+}
+
+.profile-circle {
+  background: #6754e8;
+  color: white;
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.hero-card h3 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.hero-card p {
+  color: #777;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.hero-card hr {
+  margin-top: 20px;
+  border: 1px solid #eee;
+}
+
+.features {
+  padding: 60px 8%;
+  text-align: center;
+  background: white;
+}
+
+.feature-list {
+  display: flex;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.feature {
+  flex: 1;
+  padding: 30px;
+  background: #f7f8fc;
+  border-radius: 12px;
+}
+
+.feature p {
+  color: #777;
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+.resume-form-page,
+.preview-page {
+  min-height: 100vh;
+  background: #f7f8fc;
+  padding: 40px 20px;
+}
+
+.form-header,
+.resume-form,
+.preview-actions,
+.resume-paper {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form-header {
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.form-header h1 {
+  margin: 18px 0 8px;
+  color: #242b50;
+  font-size: 38px;
+}
+
+.form-header p {
+  color: #777;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #d8daea;
+  background: white;
+  color: #242b50;
+  border-radius: 7px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.resume-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px #00000012;
+  padding: 32px;
+  text-align: left;
+}
+
+.resume-form h2,
+.resume-form label,
+.resume-form textarea,
+.resume-form .create-btn {
+  grid-column: 1 / -1;
+}
+
+.resume-form h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: #242b50;
+  font-size: 20px;
+}
+
+.resume-form label {
+  margin-bottom: -8px;
+  font-weight: 600;
+  color: #444;
+}
+
+.resume-form input,
+.resume-form textarea {
+  width: 100%;
+  border: 1px solid #d8daea;
+  border-radius: 7px;
+  background: white;
+  color: #20243a;
+  padding: 12px 14px;
+  font: inherit;
+}
+
+.resume-form input {
+  grid-column: span 1;
+}
+
+.resume-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.resume-form .create-btn {
+  justify-self: start;
+  margin-top: 12px;
+}
+
+.preview-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.resume-paper {
+  background: white;
+  min-height: 800px;
+  border-radius: 4px;
+  box-shadow: 0 12px 40px #00000018;
+  padding: 55px 65px;
+  text-align: left;
+}
+
+.resume-header {
+  border-bottom: 2px solid #242b50;
+  padding-bottom: 20px;
+}
+
+.resume-header h1 {
+  margin: 0 0 5px;
+  color: #242b50;
+  font-size: 42px;
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: 16px;
+  color: #555;
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.resume-section {
+  margin-top: 24px;
+}
+
+.resume-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6754e8;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.resume-section p {
+  color: #444;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 60px 7%;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+
+  .feature-list {
+    flex-direction: column;
+  }
+
+  .resume-form {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .resume-form input {
+    grid-column: 1 / -1;
+  }
+
+  .resume-paper {
+    padding: 35px 24px;
+  }
+
+  .preview-actions {
+    gap: 12px;
+  }
+}
+
+@media print {
+  .preview-actions {
+    display: none;
+  }
+
+  .preview-page {
+    background: white;
+    padding: 0;
+  }
+
+  .resume-paper {
+    max-width: none;
+    min-height: 100vh;
+    box-shadow: none;
+  }
+}

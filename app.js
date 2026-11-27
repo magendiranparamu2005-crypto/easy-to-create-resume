@@ -1,6 +1,6 @@
 // --- SHIVA MJ DEFAULT RESUME DATA ---
 const DEFAULT_RESUME = {
-  name: "shiva mj",
+  name: "shiva",
   phone: "6473826464",
   email: "wht isuremai@gamil.com",
   linkedin: "https://linkedin.com/in/shivamj",
